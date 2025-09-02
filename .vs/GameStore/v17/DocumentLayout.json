@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\categories\\_categoryeditor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\categories\\_categoryeditor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\repositories\\categoryreposytory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\repositories\\categoryreposytory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\home\\_inlineeditor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\_inlineeditor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\seed\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\seed\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\seedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\orders\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\orders\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\interfaces\\iorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|c:\\users\\nevermind\\source\\repos\\gamestore\\gamestore\\views\\home\\updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67DD3CB4-34CE-4861-A098-479F461C1FA9}|GameStore\\GameStore.csproj|solutionrelative:gamestore\\views\\home\\updateproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:04:16.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T13:00:40.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_CategoryEditor.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Categories\\_CategoryEditor.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Categories\\_CategoryEditor.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Categories\\_CategoryEditor.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Categories\\_CategoryEditor.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T13:00:37.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Product.cs",
+              "RelativeToolTip": "GameStore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:31:16.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_InlineEditor.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\_InlineEditor.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Home\\_InlineEditor.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\_InlineEditor.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Home\\_InlineEditor.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-02T11:04:59.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryReposytory.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\CategoryReposytory.cs",
+              "RelativeDocumentMoniker": "GameStore\\Repositories\\CategoryReposytory.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\CategoryReposytory.cs",
+              "RelativeToolTip": "GameStore\\Repositories\\CategoryReposytory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:23:14.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Category.cs",
+              "RelativeToolTip": "GameStore\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:22:54.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Seed\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Seed\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Seed\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Seed\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T17:42:51.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SeedController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\SeedController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\SeedController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\SeedController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\SeedController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:40:27.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EditOrder.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Orders\\EditOrder.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Orders\\EditOrder.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Orders\\EditOrder.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Orders\\EditOrder.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwEQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T17:34:06.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T17:32:59.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:30:55.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "GameStore\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "GameStore\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:27:56.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IOrder.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Interfaces\\IOrder.cs",
+              "RelativeDocumentMoniker": "GameStore\\Interfaces\\IOrder.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Interfaces\\IOrder.cs",
+              "RelativeToolTip": "GameStore\\Interfaces\\IOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:27:20.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "GameStore\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "GameStore\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:26:56.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderLine.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\OrderLine.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\OrderLine.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\OrderLine.cs",
+              "RelativeToolTip": "GameStore\\Models\\OrderLine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:26:27.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "GameStore\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Models\\Order.cs",
+              "RelativeToolTip": "GameStore\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:26:03.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\appsettings.json",
+              "RelativeDocumentMoniker": "GameStore\\appsettings.json",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\appsettings.json",
+              "RelativeToolTip": "GameStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-29T16:52:00.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Interfaces\\ICategory.cs",
+              "RelativeDocumentMoniker": "GameStore\\Interfaces\\ICategory.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Interfaces\\ICategory.cs",
+              "RelativeToolTip": "GameStore\\Interfaces\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T16:45:36.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\UpdateProduct.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Home\\UpdateProduct.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\UpdateProduct.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Home\\UpdateProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T16:44:30.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GameStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GameStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwDAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T16:38:37.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GameStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GameStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T16:38:03.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "GameStore\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\NEVERMIND\\source\\repos\\GameStore\\GameStore\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "GameStore\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T16:17:49.523Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
